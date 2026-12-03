@@ -1,0 +1,83 @@
+{
+  "scenario": "flask_current",
+  "root_package": "flask",
+  "nodes": [
+    {
+      "id": "blinker@1.9.0",
+      "name": "blinker",
+      "version": "1.9.0"
+    },
+    {
+      "id": "click@8.5.0",
+      "name": "click",
+      "version": "8.5.0"
+    },
+    {
+      "id": "flask@3.1.3",
+      "name": "flask",
+      "version": "3.1.3"
+    },
+    {
+      "id": "itsdangerous@2.2.0",
+      "name": "itsdangerous",
+      "version": "2.2.0"
+    },
+    {
+      "id": "jinja2@3.1.6",
+      "name": "jinja2",
+      "version": "3.1.6"
+    },
+    {
+      "id": "markupsafe@3.0.4",
+      "name": "markupsafe",
+      "version": "3.0.4"
+    },
+    {
+      "id": "werkzeug@3.1.9",
+      "name": "werkzeug",
+      "version": "3.1.9"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "flask@3.1.3",
+      "to": "blinker@1.9.0",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "flask@3.1.3",
+      "to": "click@8.5.0",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "flask@3.1.3",
+      "to": "itsdangerous@2.2.0",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "flask@3.1.3",
+      "to": "jinja2@3.1.6",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "flask@3.1.3",
+      "to": "markupsafe@3.0.4",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "flask@3.1.3",
+      "to": "werkzeug@3.1.9",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "jinja2@3.1.6",
+      "to": "markupsafe@3.0.4",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "werkzeug@3.1.9",
+      "to": "markupsafe@3.0.4",
+      "type": "DEPENDS_ON"
+    }
+  ]
+}

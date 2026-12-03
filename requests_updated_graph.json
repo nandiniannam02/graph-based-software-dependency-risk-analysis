@@ -1,0 +1,68 @@
+{
+  "scenario": "requests_updated",
+  "application": {
+    "id": "sample-requests-app",
+    "name": "Sample Python Application",
+    "version": "1.0",
+    "type": "Application"
+  },
+  "nodes": [
+    {
+      "id": "certifi@2026.10.23",
+      "name": "certifi",
+      "version": "2026.10.23",
+      "type": "PackageVersion"
+    },
+    {
+      "id": "charset-normalizer@3.5.2",
+      "name": "charset-normalizer",
+      "version": "3.5.2",
+      "type": "PackageVersion"
+    },
+    {
+      "id": "idna@3.20",
+      "name": "idna",
+      "version": "3.20",
+      "type": "PackageVersion"
+    },
+    {
+      "id": "requests@2.31.0",
+      "name": "requests",
+      "version": "2.31.0",
+      "type": "PackageVersion"
+    },
+    {
+      "id": "urllib3@2.5.0",
+      "name": "urllib3",
+      "version": "2.5.0",
+      "type": "PackageVersion"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "requests@2.31.0",
+      "to": "certifi@2026.10.23",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "requests@2.31.0",
+      "to": "charset-normalizer@3.5.2",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "requests@2.31.0",
+      "to": "idna@3.20",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "requests@2.31.0",
+      "to": "urllib3@2.5.0",
+      "type": "DEPENDS_ON"
+    }
+  ],
+  "application_dependency": {
+    "from": "sample-requests-app",
+    "to": "requests@2.31.0",
+    "type": "DEPENDS_ON"
+  }
+}

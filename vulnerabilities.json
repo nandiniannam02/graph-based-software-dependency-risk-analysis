@@ -1,0 +1,152 @@
+{
+  "source": "OSV",
+  "checked_at": "2026-10-30T22:06:29.686514+00:00",
+  "results": [
+    {
+      "package": "flask",
+      "version": "3.1.3",
+      "vulnerabilities": []
+    },
+    {
+      "package": "blinker",
+      "version": "1.9.0",
+      "vulnerabilities": []
+    },
+    {
+      "package": "click",
+      "version": "8.5.0",
+      "vulnerabilities": []
+    },
+    {
+      "package": "itsdangerous",
+      "version": "2.2.0",
+      "vulnerabilities": []
+    },
+    {
+      "package": "jinja2",
+      "version": "3.1.6",
+      "vulnerabilities": []
+    },
+    {
+      "package": "markupsafe",
+      "version": "3.0.4",
+      "vulnerabilities": []
+    },
+    {
+      "package": "werkzeug",
+      "version": "3.1.9",
+      "vulnerabilities": []
+    },
+    {
+      "package": "pip",
+      "version": "26.2.1",
+      "vulnerabilities": []
+    },
+    {
+      "package": "pipdeptree",
+      "version": "4.2.10",
+      "vulnerabilities": []
+    },
+    {
+      "package": "nab",
+      "version": "0.0.23",
+      "vulnerabilities": []
+    },
+    {
+      "package": "nab-index",
+      "version": "0.0.23",
+      "vulnerabilities": []
+    },
+    {
+      "package": "nab-provider",
+      "version": "0.0.23",
+      "vulnerabilities": []
+    },
+    {
+      "package": "nab-markersets",
+      "version": "0.0.23",
+      "vulnerabilities": []
+    },
+    {
+      "package": "nab-resolver",
+      "version": "0.0.23",
+      "vulnerabilities": []
+    },
+    {
+      "package": "typing-extensions",
+      "version": "4.16.0",
+      "vulnerabilities": []
+    },
+    {
+      "package": "packaging",
+      "version": "26.3",
+      "vulnerabilities": []
+    },
+    {
+      "package": "truststore",
+      "version": "0.10.5",
+      "vulnerabilities": []
+    },
+    {
+      "package": "urllib3",
+      "version": "2.8.0",
+      "vulnerabilities": []
+    },
+    {
+      "package": "nab-project",
+      "version": "0.0.23",
+      "vulnerabilities": []
+    },
+    {
+      "package": "build",
+      "version": "1.6.1",
+      "vulnerabilities": []
+    },
+    {
+      "package": "colorama",
+      "version": "0.4.6",
+      "vulnerabilities": []
+    },
+    {
+      "package": "pyproject-hooks",
+      "version": "1.3.3",
+      "vulnerabilities": []
+    },
+    {
+      "package": "installer",
+      "version": "1.1.0",
+      "vulnerabilities": []
+    },
+    {
+      "package": "tomli",
+      "version": "2.5.0",
+      "vulnerabilities": []
+    },
+    {
+      "package": "tomli-w",
+      "version": "1.2.0",
+      "vulnerabilities": []
+    },
+    {
+      "package": "requests",
+      "version": "2.34.2",
+      "vulnerabilities": []
+    },
+    {
+      "package": "certifi",
+      "version": "2026.10.23",
+      "vulnerabilities": []
+    },
+    {
+      "package": "charset-normalizer",
+      "version": "3.5.2",
+      "vulnerabilities": []
+    },
+    {
+      "package": "idna",
+      "version": "3.20",
+      "vulnerabilities": []
+    }
+  ],
+  "failed_queries": []
+}

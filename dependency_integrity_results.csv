@@ -1,0 +1,5 @@
+snapshot,expected_packages,actual_packages,expected_links,actual_links,application_check,result
+flask_historical,7,7,8,8,PASS,PASS
+flask_current,7,7,8,8,PASS,PASS
+requests_historical,5,5,4,4,PASS,PASS
+requests_updated,5,5,4,4,PASS,PASS

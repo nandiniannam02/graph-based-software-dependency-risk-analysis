@@ -1,0 +1,31 @@
+# Local environments and Python artifacts
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Local/editor/system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Installed wheels from local test environment
+test_packages/

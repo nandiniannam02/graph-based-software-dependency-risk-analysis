@@ -1,0 +1,25 @@
+{
+  "source": "OSV",
+  "checked_at": "2026-10-30T22:14:41.404240+00:00",
+  "comparison": {
+    "3.1.4": {
+      "package": "jinja2",
+      "version": "3.1.4",
+      "vulnerability_ids": [
+        "GHSA-cpwx-vrp4-4pq7",
+        "GHSA-gmj6-6f8f-6699",
+        "GHSA-q2x7-8rv6-6q7h",
+        "PYSEC-2026-1471",
+        "PYSEC-2026-1472",
+        "PYSEC-2026-1475"
+      ],
+      "count": 6
+    },
+    "3.1.6": {
+      "package": "jinja2",
+      "version": "3.1.6",
+      "vulnerability_ids": [],
+      "count": 0
+    }
+  }
+}
